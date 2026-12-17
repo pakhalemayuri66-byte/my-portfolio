@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <h2>My Portfolio</h2>
+      <button class="menu-btn" onclick="openMenu()">☰</button>
+
+      <ul id="sideMenu">
+    
+        <button class="close-btn" onclick="closeMenu()">×</button>
+        <li><a href="#Home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#Projects">Projects</a></li>
+        
+      </ul>
+    
+    </nav>
+
+    <section class="home" id="Home">
+      <div class="content">
+        <h1>Hello, I'm Mayuri</h1>
+        <h2>Full Stack Developer</h2>
+
+        <p>
+          I am an IT Engineering student. I love programming and web
+          development. I want to build creative and useful websites.
+        </p>
+
+        <button>Download Resume</button>
+      </div>
+
+      <div class="image">
+        <img
+          src="img/WhatsApp Image 2026-12-15 at 9.48.31 PM.jpeg"
+          alt="My Profile"
+        />
+      </div>
+    </section>
+
+
+<section class="about" id="about">
+
+    <div class="about-image">
+        <img src="img/WhatsApp Image 2026-12-16 at 8.09.24 PM.jpeg" alt="My Photo">
+    </div>
+
+    <div class="about-container">
+
+        <h1>About <span>Me</span></h1>
+
+        <h2>IT Engineering Student</h2>
+
+        <p>
+            Hello! I am Mayuri, a Third Year Information
+            Technology Engineering student.
+
+            I am passionate about programming, web 
+            development and learning new technologies.
+            I enjoy solving problems and creating
+            innovative projects.
+        </p>
+
+        <div class="about-details">
+            <p><b>Name:</b> Mayuri</p>
+            <p><b>Education:</b> B.Tech IT</p>
+            <p><b>Interest:</b> Full Stack Development</p>
+        </div>
+
+        <a href="#contact" class="about-btn">Contact Me</a>
+
+    </div>
+</section>
+
+
+<section class="skills" id="skills">
+
+    <h1>My <span>Skills</span></h1>
+    <p class="skills-subtitle">
+        My technical knowledge & expertise
+    </p>
+
+    <div class="skills-container">
+
+        <!-- Programming -->
+        <div class="skill-card">
+            <div class="skill-icon">💻</div>
+            <h2>Programming</h2>
+            <div class="skill-items">
+                <span>C++</span>
+                <span>Java</span>
+                <span>Python</span>
+            </div>
+        </div>
+
+        <!-- Web Development -->
+        <div class="skill-card">
+            <div class="skill-icon">🌐</div>
+            <h2>Web Development</h2>
+            <div class="skill-items">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>React</span>
+            </div>
+        </div>
+
+        <!-- Database -->
+        <div class="skill-card">
+            <div class="skill-icon">🗄️</div>
+            <h2>Database</h2>
+            <div class="skill-items">
+                <span>SQL</span>
+                <span>MySQL</span>
+                <span>MongoDB</span>
+            </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-card">
+            <div class="skill-icon">⚙️</div>
+            <h2>Tools</h2>
+            <div class="skill-items">
+                <span>VS Code</span>
+                <span>Git</span>
+                <span>GitHub</span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Soft Skills -->
+    <div class="soft-skills">
+        <h2>Soft <span>Skills</span></h2>
+
+        <div class="soft-skill-items">
+            <span>Communication</span>
+            <span>Problem Solving</span>
+            <span>Teamwork</span>
+            <span>Quick Learning</span>
+        </div>
+    </div>
+
+</section>
+
+
+
+<section class="contact" id="contact">
+    <h1>Contact <span>Me</span></h1>
+    <p class="contact-subtitle">Let's connect and work together!</p>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+            <h2>Get In Touch</h2>
+            <p>Feel free to contact me for any opportunities or collaboration.</p>
+
+            <p>📧 Email: your-email@gmail.com</p>
+            <p>📍 Location: Nashik, Maharashtra</p>
+            <p>💼 LinkedIn: Your LinkedIn Profile</p>
+            <p>🐙 GitHub: Your GitHub Profile</p>
+        </div>
+
+
+<form class="contact-form" id="contactForm">
+
+    <input type="text" id="name"
+        placeholder="Your Name" required>
+
+    <input type="email" id="email"
+        placeholder="Your Email" required>
+
+    <input type="text" id="subject"
+        placeholder="Subject" required>
+
+    <textarea id="message"
+        placeholder="Your Message"
+        rows="5" required></textarea>
+
+    <button type="submit">Send Message</button>
+
+    <p id="formStatus"></p>
+
+</form>
+
+     
+    </div>
+</section>
+
+
+```html
+<section class="projects" id="Projects">
+
+    <h1>My <span>Projects</span></h1>
+    <p class="project-subtitle">Some projects I have worked on</p>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+            <div class="project-icon">🌱</div>
+            <h2>FasalDisha</h2>
+            <p>
+                An agriculture platform that helps farmers compare
+                market prices and find better selling opportunities.
+            </p>
+            <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+            <a href="#" class="project-btn">View Project</a>
+        </div>
+
+        <div class="project-card">
+            <div class="project-icon">🎓</div>
+            <h2>CampusCare</h2>
+            <p>
+                A college complaint management system where students
+                can submit complaints and track their status.
+            </p>
+            <div class="project-tech">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>MongoDB</span>
+            </div>
+            <a href="#" class="project-btn">View Project</a>
+        </div>
+
+        <div class="project-card">
+            <div class="project-icon">💻</div>
+            <h2>Personal Portfolio</h2>
+            <p>
+                A personal website to showcase my skills,
+                education, projects and contact information.
+            </p>
+            <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+            <a href="#" class="project-btn">View Project</a>
+        </div>
+
+    </div>
+</section>
+
+
+<script src="script.js"></script>
+</html>
+<body>
+    
